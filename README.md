@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @metallitron
 - 👀 I’m interested in python,SQL and java
-- 🌱 I’m currently learning basics of python
+- 🌱 I’m currently working on industrial automation
 - 💞️ I’m looking to collaborate on ...
 - 📫 you can reach me in metallitron1@gmail.com
 
